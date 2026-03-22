@@ -1,0 +1,208 @@
+{
+  "header": {
+    "title": "சகாயக் AI",
+    "home": "முகப்பு",
+    "library": "நூலகம்",
+    "about": "எங்களைப் பற்றி"
+  },
+  "hero": {
+    "title": "சகாயக் AI க்கு வரவேற்கிறோம்",
+    "subtitle": "உங்கள் அறிவார்ந்த கற்றல் உதவியாளர்",
+    "description": "மேம்பட்ட AI தொழில்நுட்பத்தால் இயக்கப்படும் பாடப்புத்தகங்கள் மற்றும் கல்வி வளங்களின் எங்கள் பரந்த தொகுப்பை ஆராயுங்கள்",
+    "selectLanguage": "உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்",
+    "exploreButton": "நூலகத்தை ஆராயுங்கள்",
+    "learnMoreButton": "மேலும் அறிக"
+  },
+  "features": {
+    "title": "முக்கிய அம்சங்கள்",
+    "aiPowered": {
+      "title": "AI இயக்கம்",
+      "description": "உங்கள் கற்றல் அனுபவத்தை மேம்படுத்த மேம்பட்ட செயற்கை நுண்ணறிவு"
+    },
+    "vastLibrary": {
+      "title": "பரந்த நூலகம்",
+      "description": "ஆயிரக்கணக்கான பாடப்புத்தகங்கள் மற்றும் கல்வி பொருட்களுக்கான அணுகல்"
+    },
+    "interactive": {
+      "title": "ஊடாடும் கற்றல்",
+      "description": "ஊடாடும் அம்சங்கள் மற்றும் கருவிகள் மூலம் உள்ளடக்கத்துடன் ஈடுபடுங்கள்"
+    },
+    "personalized": {
+      "title": "தனிப்பயனாக்கப்பட்ட அனுபவம்",
+      "description": "உங்கள் கற்றல் விருப்பங்களின் அடிப்படையில் தயாரிக்கப்பட்ட பரிந்துரைகள்"
+    }
+  },
+  "library": {
+    "title": "பாடப்புத்தக நூலகம்",
+    "subtitle": "எங்கள் கல்வி வளங்களின் தொகுப்பை உலாவுக",
+    "searchPlaceholder": "தலைப்பு அல்லது ஆசிரியர் மூலம் தேடுங்கள்...",
+    "noBooks": "தற்போது புத்தகங்கள் எதுவும் கிடைக்கவில்லை.",
+    "author": "ஆசிரியர்",
+    "pages": "பக்கங்கள்",
+    "viewDetails": "விவரங்களைக் காண்க"
+  },
+  "login": {
+    "title": "சகாயக் AI",
+    "subtitle": "கல்வி உதவியாளர் தளம்",
+    "welcome": "ஆசிரியர் உள்நுழைவு",
+    "instruction": "தொடர உங்கள் சான்றுகளை உள்ளிடவும்",
+    "teacherName": "ஆசிரியர் பெயர்",
+    "password": "கடவுச்சொல்",
+    "usernamePlaceholder": "உங்கள் ஆசிரியர் பெயரை உள்ளிடவும்",
+    "passwordPlaceholder": "உங்கள் கடவுச்சொல்லை உள்ளிடவும்",
+    "rememberMe": "என்னை நினைவில் வைத்துக்கொள்",
+    "forgotPassword": "கடவுச்சொல் மறந்துவிட்டீர்களா?",
+    "loginButton": "உள்நுழையவும்",
+    "loggingIn": "உள்நுழைகிறது...",
+    "demoTitle": "டெமோ சான்றுகள்:",
+    "demoUsername": "பயனர் பெயர்: teacher",
+    "demoPassword": "கடவுச்சொல்: password123",
+    "footer": "© 2024 சகாயக் AI. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன.",
+    "errors": {
+      "usernameRequired": "ஆசிரியர் பெயர் தேவை",
+      "passwordRequired": "கடவுச்சொல் தேவை",
+      "invalidCredentials": "தவறான ஆசிரியர் பெயர் அல்லது கடவுச்சொல்",
+      "loginFailed": "உள்நுழைவு தோல்வி. மீண்டும் முயற்சிக்கவும்."
+    }
+  },
+  "bookDetail": {
+    "backToLibrary": "நூலகத்திற்குத் திரும்பு",
+    "bookInfo": "புத்தக தகவல்",
+    "title": "தலைப்பு",
+    "author": "ஆசிரியர்",
+    "originalFilename": "அசல் கோப்பு பெயர்",
+    "totalPages": "மொத்த பக்கங்கள்",
+    "uploadedDate": "பதிவேற்றிய தேதி",
+    "tocPages": "பொருளடக்க பக்கங்கள்",
+    "chapterCount": "அத்தியாய எண்ணிக்கை",
+    "tocExtracted": "பொருளடக்கம் பிரித்தெடுக்கப்பட்டது",
+    "yes": "ஆம்",
+    "no": "இல்லை",
+    "downloadPdf": "PDF பதிவிறக்கம்",
+    "readOnline": "ஆன்லைனில் படிக்க",
+    "viewToc": "பொருளடக்கத்தைக் காண்க",
+    "loading": "புத்தக விவரங்கள் ஏற்றப்படுகிறது...",
+    "error": "பிழை",
+    "notFound": "புத்தகம் காணப்படவில்லை",
+    "downloadFailed": "Failed to download PDF: {{error}}"
+  },
+  "about": {
+    "title": "சகாயக் AI பற்றி",
+    "subtitle": "செயற்கை நுண்ணறிவு மூலம் கல்வியை வலுப்படுத்துதல்",
+    "description": "சகாயக் AI என்பது மாணவர்கள் கற்றுக்கொள்ளும் மற்றும் ஆசிரியர்கள் கற்பிக்கும் முறையை மாற்றுவதற்கு செயற்கை நுண்ணறிவின் சக்தியை பயன்படுத்தும் ஒரு அதிநவீன கல்வி தளமாகும்.",
+    "missionDescription1": "சஹாயக் AI என்பது குறிப்பாக இந்திய மாணவர்களுக்காக வடிவமைக்கப்பட்ட ஒரு புதுமையான ஆன்லைன் AI ஆசிரியர் உதவியாளர் தளம் ஆகும். மொழி பன்முகத்தன்மை முதல் பல்வேறு கல்வி வளங்கள் வரை இந்தியா முழுவதும் உள்ள கற்பவர்கள் எதிர்கொள்ளும் தனித்துவமான சவால்களை நாங்கள் புரிந்துகொள்கிறோம் - மேலும் அறிவார்ந்த தொழில்நுட்பம் மூலம் இந்த இடைவெளிகளை நிரப்ப நாங்கள் உறுதிபூண்டுள்ளோம்.",
+    "missionDescription2": "எங்கள் தளம் ஒரு டிஜிட்டல் 'சஹாயக்' (உதவியாளர்) ஆக செயல்படுகிறது, இது கிராமப்புற மற்றும் நகர்ப்புற இந்தியா முழுவதும் உள்ள மாணவர்களுக்கு அவர்களின் விருப்பமான மொழியில் தரமான கல்வி உள்ளடக்கத்தை அணுக உதவுகிறது, பாடநூல்கள் மூலம் திறமையாக செல்ல உதவுகிறது மற்றும் அனைவருக்கும் கற்றலை மேலும் உள்ளடக்கிய மற்றும் அணுகக்கூடியதாக ஆக்குகிறது.",
+    "ourMission": {
+      "title": "எங்கள் நோக்கம்",
+      "description": "பல இந்திய மொழிகளில் மாணவர்களுக்கு அறிவார்ந்த, அணுகக்கூடிய மற்றும் தனிப்பயனாக்கப்பட்ட கற்றல் அனுபவங்களை வழங்குவதன் மூலம் இந்தியாவில் கல்வியை ஜனநாயகப்படுத்துவது."
+    },
+    "platformFeatures": "தள அம்சங்கள்",
+    "features": {
+      "aiPowered": {
+        "title": "AI-இயக்கப்படும் கற்றல்",
+        "description": "மேம்பட்ட AI அல்காரிதம்கள் இந்திய மாணவர்களுக்கு அவர்களின் தாய்மொழிகளில் தனிப்பயனாக்கப்பட்ட விளக்கங்கள் மூலம் சிக்கலான கருத்துக்களை புரிந்துகொள்ள உதவுகின்றன."
+      },
+      "digitalLibrary": {
+        "title": "டிஜிட்டல் நூலகம்",
+        "description": "இந்தியா முழுவதும் எப்போது வேண்டுமானாலும், எங்கு வேண்டுமானாலும் NCERT மற்றும் மாநில வாரிய பாடநூல்களுடன் கல்வி பொருட்களை அணுகவும்."
+      },
+      "smartAnalysis": {
+        "title": "ஸ்மார்ட் உள்ளடக்க பகுப்பாய்வு",
+        "description": "இந்திய பாடத்திட்ட பொருட்கள் மூலம் திறமையான வழிசெலுத்தலுக்கு அறிவார்ந்த அத்தியாய கண்டறிதல் மற்றும் உள்ளடக்க பிரித்தெடுத்தல்."
+      },
+      "multiLanguage": {
+        "title": "பன்மொழி ஆதரவு",
+        "description": "இந்தி, வங்காளம், தமிழ், தெலுங்கு, கன்னடம், மலையாளம், மராத்தி, குஜராத்தி மற்றும் பல இந்திய மொழிகளை ஆதரிக்கிறது."
+      }
+    },
+    "offerings": {
+      "item1": "இந்திய பாடநூல்களுக்கு ஸ்மார்ட் வழிசெலுத்தலுடன் ஊடாடல் PDF பார்வையாளர்",
+      "item2": "பல எழுத்துமுறைகளில் தானியங்கி பொருளடக்க அட்டவணை பிரித்தெடுத்தல்",
+      "item3": "NCERT மற்றும் மாநில பாடத்திட்டங்களுக்கு அத்தியாய வாரியான உள்ளடக்க அமைப்பு",
+      "item4": "இந்திய கல்வி முறைக்கு ஏற்ப AI-உதவியுடன் கற்றல் பரிந்துரைகள்",
+      "item5": "முக்கிய இந்திய மொழிகளை ஆதரிக்கும் பன்மொழி இடைமுகம்"
+    },
+    "studentProjectNote": "சஹாயக் AI என்பது இந்தியாவில் இருந்து ஒரு மாணவர் திட்டம், செயற்கை நுண்ணறிவு எப்படி நமது நாட்டில் கல்வியை மாற்ற முடியும் என்பதை நிரூபிப்பதை நோக்கமாகக் கொண்டுள்ளது. இந்த தளம் இந்திய மாணவர்களுக்கு கல்வி வளங்களை மேலும் அணுகக்கூடியதாக மாற்றுவதில் AI இன் திறனை வெளிப்படுத்துகிறது, அவர்களின் மொழி அல்லது இருப்பிடம் எதுவாக இருந்தாலும்.",
+    "whatWeOffer": {
+      "title": "நாங்கள் என்ன வழங்குகிறோம்",
+      "item1": "இந்திய பாடநூல்களுக்கு ஸ்மார்ட் வழிசெலுத்தலுடன் ஊடாடல் PDF பார்வையாளர்",
+      "item2": "பல எழுத்துமுறைகளில் தானியங்கி பொருளடக்க அட்டவணை பிரித்தெடுத்தல்",
+      "item3": "NCERT மற்றும் மாநில பாடத்திட்டங்களுக்கு அத்தியாய வாரியான உள்ளடக்க அமைப்பு",
+      "item4": "இந்திய கல்வி முறைக்கு ஏற்ப AI-உதவியுடன் கற்றல் பரிந்துரைகள்",
+      "item5": "முக்கிய இந்திய மொழிகளை ஆதரிக்கும் பன்மொழி இடைமுகம்"
+    },
+    "whyChooseUs": {
+      "title": "ஏன் சகாயக் AI தேர்வு செய்ய வேண்டும்?",
+      "aiTechnology": {
+        "title": "மேம்பட்ட AI தொழில்நுட்பம்",
+        "description": "கற்றல் விளைவுகளை மேம்படுத்த எங்கள் தளம் அதிநவீன செயற்கை நுண்ணறிவைப் பயன்படுத்துகிறது."
+      },
+      "accessibility": {
+        "title": "அணுகல்",
+        "description": "எந்த நேரத்திலும், எங்கும், எந்த சாதனத்திலும் கல்வி உள்ளடக்கத்தை அணுகுங்கள்."
+      },
+      "personalization": {
+        "title": "தனிப்பயனாக்கம்",
+        "description": "உங்கள் கற்றல் பாணி மற்றும் விருப்பங்களுக்கு ஏற்ப பரிந்துரைகளைப் பெறுங்கள்."
+      },
+      "community": {
+        "title": "சமூகம்",
+        "description": "கற்பவர்கள் மற்றும் கல்வியாளர்களின் வளரும் சமூகத்தில் சேரவும்."
+      }
+    }
+  },
+  "footer": {
+    "rights": "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+    "tagline": "AI மூலம் கல்வியை வலுப்படுத்துதல்"
+  },
+  "chapters": {
+    "title": "Chapters",
+    "loading": "Loading chapters...",
+    "error": "Error loading chapters",
+    "noChapters": "No chapters found in this textbook",
+    "tocNotExtracted": "Table of Contents needs to be extracted first",
+    "extractTocHint": "Use the \"Set Table of Contents\" button to extract chapters",
+    "tocExtracted": "TOC Extracted",
+    "pages": "Pages",
+    "pagesCount": "pages",
+    "subsections": "Subsections will be displayed here",
+    "totalChapters": "Total Chapters",
+    "tocPages": "TOC Pages",
+    "totalPages": "Total Pages",
+    "avgPagesPerChapter": "Avg Pages/Chapter",
+    "deleteSuccess": "Chapter \"{{title}}\" deleted successfully",
+    "deleteFailed": "Failed to delete chapter: {{error}}",
+    "summaryFailed": "Failed to generate summary: {{error}}",
+    "worksheetFailed": "Failed to generate worksheet: {{error}}",
+    "updateFailed": "Failed to update chapter: {{error}}",
+    "editChapter": "Edit Chapter {{number}}",
+    "chapterTitle": "Chapter Title",
+    "enterChapterTitle": "Enter chapter title",
+    "pageRange": "Page Range",
+    "startPage": "Start page",
+    "endPage": "End page",
+    "selectPagesFromPDF": "Select Pages from PDF",
+    "currentSelection": "Current selection",
+    "pagesRange": "Pages {{start}} - {{end}} ({{total}} pages total)",
+    "cancel": "Cancel",
+    "updating": "Updating...",
+    "updateChapter": "Update Chapter",
+    "worksheetSettings": "Worksheet Settings",
+    "chapter": "Chapter",
+    "numberOfQuestions": "Number of Questions",
+    "deleteConfirmation": "Delete Confirmation",
+    "deleteConfirmMessage": "Are you sure you want to delete the chapter \"{{title}}\"?",
+    "warning": "Warning",
+    "deleteWarningMessage": "This action cannot be undone. All associated files and data will be permanently deleted.",
+    "deleteChapter": "Delete Chapter",
+    "chapterSummary": "Chapter {{number}} Summary",
+    "summary": "Summary",
+    "keyConcepts": "Key Concepts",
+    "close": "Close",
+    "downloadPdf": "பிடிஎஃப் பதிவிறக்கம்"  },
+  "stats": {
+    "books": "டிஜிட்டல் புத்தகங்கள்",
+    "languages": "ஆதரிக்கப்படும் மொழிகள்",
+    "users": "சோதனை பயனர்கள்",
+    "satisfaction": "திட்ட கட்டம்"  }
+}

@@ -1,0 +1,769 @@
+{
+  "header": {
+    "title": "SAHAYAK AI",
+    "home": "Home",
+    "library": "Library",
+    "about": "About",
+    "login": "Teacher Login",
+    "logout": "Logout",
+    "welcome": "Welcome",
+    "tagline": "Rural teaching companion",
+    "workflowBadge": "Built for textbook-first teaching workflows",
+    "signedInAs": "Signed in as",
+    "aiUsage": "AI usage today",
+    "aiUsageCount": "{{used}} / {{limit}}"
+  },
+  "hero": {
+    "title": "Welcome to SAHAYAK AI",
+    "subtitle": "Your Intelligent Learning Assistant",
+    "description": "Explore our vast collection of textbooks and educational resources powered by advanced AI technology",
+    "selectLanguage": "Select Your Language",
+    "exploreButton": "Explore Library",
+    "learnMoreButton": "Learn More"
+  },
+  "features": {
+    "title": "Key Features",
+    "aiPowered": {
+      "title": "AI-Powered",
+      "description": "Advanced artificial intelligence to enhance your learning experience"
+    },
+    "vastLibrary": {
+      "title": "Vast Library",
+      "description": "Access thousands of textbooks and educational materials"
+    },
+    "interactive": {
+      "title": "Interactive Learning",
+      "description": "Engage with content through interactive features and tools"
+    },
+    "personalized": {
+      "title": "Personalized Experience",
+      "description": "Tailored recommendations based on your learning preferences"
+    }
+  },
+  "library": {
+    "title": "Textbook Library",
+    "subtitle": "Browse our collection of educational resources",
+    "searchPlaceholder": "Search by title or author...",
+    "noBooks": "No books available at the moment.",
+    "author": "Author",
+    "pages": "pages",
+    "viewDetails": "View Details",
+    "uploadTextbook": "Upload textbook",
+    "success": "Success",
+    "uploadSuccessMessage": "Textbook uploaded successfully. Opening your refreshed library...",
+    "cancel": "Cancel",
+    "uploading": "Uploading...",
+    "upload": "Upload"
+  },
+  "login": {
+    "title": "Sahayak AI",
+    "subtitle": "Educational Assistant Platform",
+    "welcome": "Teacher Login",
+    "instruction": "Please enter your credentials to continue",
+    "teacherName": "Teacher Name",
+    "password": "Password",
+    "usernamePlaceholder": "Enter your teacher name",
+    "passwordPlaceholder": "Enter your password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Sign In",
+    "loggingIn": "Logging in...",
+    "demoTitle": "Demo Credentials:",
+    "demoUsername": "Username: teacher",
+    "demoPassword": "Password: password123",
+    "footer": "© 2024 Sahayak AI. All rights reserved.",
+    "errors": {
+      "usernameRequired": "Teacher name is required",
+      "passwordRequired": "Password is required",
+      "invalidCredentials": "Invalid teacher name or password",
+      "loginFailed": "Login failed. Please try again."
+    }
+  },
+  "bookDetail": {
+    "backToLibrary": "Back to Library",
+    "bookInfo": "Book Information",
+    "title": "Title",
+    "author": "Author",
+    "originalFilename": "Original Filename",
+    "totalPages": "Total Pages",
+    "uploadedDate": "Uploaded Date",
+    "tocPages": "TOC Pages",
+    "chapterCount": "Chapter Count",
+    "tocExtracted": "TOC Extracted",
+    "yes": "Yes",
+    "no": "No",
+    "downloadPdf": "Download PDF",
+    "readOnline": "Read Online",
+    "viewToc": "View Table of Contents",
+    "loading": "Loading book details...",
+    "error": "Error",
+    "notFound": "Book not found",
+    "downloadFailed": "Failed to download PDF: {{error}}"
+  },
+  "about": {
+    "title": "About SAHAYAK AI",
+    "subtitle": "Empowering Education with Artificial Intelligence",
+    "description": "SAHAYAK AI is a cutting-edge educational platform that leverages the power of artificial intelligence to transform the way students learn and educators teach. Our mission is to make quality education accessible, engaging, and personalized for everyone.",
+    "missionDescription1": "Sahayak AI is an innovative online AI teacher assistant platform designed specifically for Indian students. We understand the unique challenges faced by learners across India - from language diversity to varying educational resources - and we're committed to bridging these gaps through intelligent technology.",
+    "missionDescription2": "Our platform serves as a digital 'sahayak' (assistant) that empowers students across rural and urban India to access quality educational content in their preferred language, helping them navigate through textbooks efficiently and making learning more inclusive and accessible for all.",
+    "ourMission": {
+      "title": "Our Mission",
+      "description": "To democratize education in India by providing intelligent, accessible, and personalized learning experiences to students in multiple Indian languages."
+    },
+    "platformFeatures": "Platform Features",
+    "features": {
+      "aiPowered": {
+        "title": "AI-Powered Learning",
+        "description": "Advanced AI algorithms help Indian students understand complex concepts through personalized explanations in their native languages."
+      },
+      "digitalLibrary": {
+        "title": "Digital Library",
+        "description": "Access NCERT and state board textbooks along with educational materials anytime, anywhere across India."
+      },
+      "smartAnalysis": {
+        "title": "Smart Content Analysis",
+        "description": "Intelligent chapter detection and content extraction for efficient navigation through Indian curriculum materials."
+      },
+      "multiLanguage": {
+        "title": "Multi-Language Support",
+        "description": "Supporting Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati and more Indian languages."
+      }
+    },
+    "offerings": {
+      "item1": "Interactive PDF viewer with smart navigation for Indian textbooks",
+      "item2": "Automatic table of contents extraction in multiple scripts",
+      "item3": "Chapter-wise content organization for NCERT and state curricula",
+      "item4": "AI-assisted learning recommendations tailored for Indian education system",
+      "item5": "Multi-language interface supporting major Indian languages"
+    },
+    "studentProjectNote": "Sahayak AI is a student project from India, aimed at demonstrating how artificial intelligence can transform education in our country. This platform showcases the potential of AI in making educational resources more accessible to Indian students, regardless of their language or location.",
+    "whatWeOffer": {
+      "title": "What We Offer",
+      "item1": "Comprehensive digital library with thousands of textbooks",
+      "item2": "AI-powered content analysis and summarization",
+      "item3": "Interactive learning tools and assessments",
+      "item4": "Personalized learning recommendations",
+      "item5": "Multi-language support for diverse learners"
+    },
+    "whyChooseUs": {
+      "title": "Why Choose SAHAYAK AI?",
+      "aiTechnology": {
+        "title": "Advanced AI Technology",
+        "description": "Our platform uses state-of-the-art artificial intelligence to enhance learning outcomes."
+      },
+      "accessibility": {
+        "title": "Accessibility",
+        "description": "Access educational content anytime, anywhere, on any device."
+      },
+      "personalization": {
+        "title": "Personalization",
+        "description": "Get recommendations tailored to your learning style and preferences."
+      },
+      "community": {
+        "title": "Community",
+        "description": "Join a growing community of learners and educators."
+      }
+    }
+  },
+  "chapters": {
+    "title": "Chapters",
+    "loading": "Loading chapters...",
+    "error": "Error loading chapters",
+    "noChapters": "No chapters found in this textbook",
+    "tocNotExtracted": "Table of Contents needs to be extracted first",
+    "extractTocHint": "Use the \"Set Table of Contents\" button to extract chapters",
+    "tocExtracted": "TOC Extracted",
+    "pages": "Pages",
+    "pagesCount": "pages",
+    "subsections": "Subsections will be displayed here",
+    "totalChapters": "Total Chapters",
+    "tocPages": "TOC Pages",
+    "totalPages": "Total Pages",
+    "avgPagesPerChapter": "Avg Pages/Chapter",
+    "deleteSuccess": "Chapter \"{{title}}\" deleted successfully",
+    "deleteFailed": "Failed to delete chapter: {{error}}",
+    "summaryFailed": "Failed to generate summary: {{error}}",
+    "worksheetFailed": "Failed to generate worksheet: {{error}}",
+    "updateFailed": "Failed to update chapter: {{error}}",
+    "editChapter": "Edit Chapter {{number}}",
+    "chapterTitle": "Chapter Title",
+    "enterChapterTitle": "Enter chapter title",
+    "pageRange": "Page Range",
+    "startPage": "Start page",
+    "endPage": "End page",
+    "selectPagesFromPDF": "Select Pages from PDF",
+    "currentSelection": "Current selection",
+    "pagesRange": "Pages {{start}} - {{end}} ({{total}} pages total)",
+    "cancel": "Cancel",
+    "updating": "Updating...",
+    "updateChapter": "Update Chapter",
+    "worksheetSettings": "Worksheet Settings",
+    "chapter": "Chapter",
+    "numberOfQuestions": "Number of Questions",
+    "deleteConfirmation": "Delete Confirmation",
+    "deleteConfirmMessage": "Are you sure you want to delete the chapter \"{{title}}\"?",
+    "warning": "Warning",
+    "deleteWarningMessage": "This action cannot be undone. All associated files and data will be permanently deleted.",
+    "deleteChapter": "Delete Chapter",
+    "chapterSummary": "Chapter {{number}} Summary",
+    "summary": "Summary",
+    "keyConcepts": "Key Concepts",
+    "close": "Close",
+    "downloadPdf": "Download PDF",
+    "aiUsageLimitReached": "Today's AI limit of {{limit}} actions has been reached for {{teacherName}}. Try again tomorrow."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Empowering Education with AI",
+    "supportSystem": "Teacher support system",
+    "description": "A practical teaching workspace for rural classrooms: upload a textbook, mark the table of contents, create chapters, and generate lesson tools in the language your students use every day.",
+    "workflowTitle": "Core workflow",
+    "workflowItems": [
+      "Upload PDF textbooks and manage them in one library.",
+      "Mark TOC pages and auto-create chapter records.",
+      "Generate summaries, worksheets, quizzes, translations, and reading feedback."
+    ],
+    "navigationTitle": "Navigation",
+    "copyright": "(c) {{year}} Sahayak AI. Designed for dependable daily classroom use.",
+    "offlineMessage": "Offline-safe saved copies are available for previously loaded content."
+  },
+  "stats": {
+    "books": "Digital Books",
+    "languages": "Languages Supported",
+    "users": "Test Users",
+    "satisfaction": "Project Phase"
+  },
+  "languageSelector": {
+    "title": "Teaching language",
+    "description": "Choose the language your classroom uses most often.",
+    "loading": "Preparing the translated workspace..."
+  },
+  "loader": {
+    "title": "Building a calm teacher-first workspace",
+    "messages": [
+      "Preparing today's classroom workspace",
+      "Organizing textbooks and chapter tools",
+      "Getting lesson, quiz, and language features ready"
+    ]
+  },
+  "appShell": {
+    "booting": "Getting the teacher dashboard ready for today's work",
+    "loadingWorkspace": "Opening the workspace and restoring saved progress",
+    "restoringSession": "Checking your saved teacher session and restoring the workspace",
+    "preparingTranslation": "Preparing the full translated workspace"
+  },
+  "connectionBanner": {
+    "title": "You are offline.",
+    "description": "Saved textbooks and earlier generated content can still open. Uploads and fresh AI generation will start working again once the connection returns."
+  },
+  "homePage": {
+    "languageModal": {
+      "eyebrow": "Choose your language",
+      "title": "Set the classroom language you want to see first",
+      "description": "You can change this any time from the top navigation. The app will remember your preference on this device."
+    },
+    "hero": {
+      "badge": "Built for rural teachers",
+      "title": "A calm teaching workspace for turning one textbook into many classroom-ready resources.",
+      "description": "Sahayak AI helps teachers upload a textbook, organize chapters, prepare local-language teaching material, and guide students with summaries, worksheets, schedules, and reading support from one place.",
+      "chips": [
+        "Textbook upload",
+        "TOC-based chapter creation",
+        "Lesson, quiz, and translation tools"
+      ],
+      "buttons": {
+        "library": "Open textbook library",
+        "login": "Teacher login"
+      },
+      "stats": {
+        "languages": {
+          "title": "9 languages",
+          "description": "Ready for multilingual classroom preparation."
+        },
+        "voice": {
+          "title": "Voice tools",
+          "description": "Transcription and reading evaluation built into chapter work."
+        },
+        "offline": {
+          "title": "Offline-safe reuse",
+          "description": "Saved copies help teachers return to earlier work quickly."
+        }
+      },
+      "illustrationBadges": [
+        "Teacher-first workflow",
+        "Mobile-friendly",
+        "Classroom planning"
+      ]
+    },
+    "workflowStepLabel": "Step",
+    "workflowSteps": [
+      {
+        "title": "Upload one textbook",
+        "description": "Bring a chapter book, workbook, or guide into one safe digital shelf for your class."
+      },
+      {
+        "title": "Mark the table of contents",
+        "description": "Select the TOC pages once and let the system create usable chapters from the same book."
+      },
+      {
+        "title": "Generate classroom tools",
+        "description": "Create summaries, worksheets, lesson plans, quizzes, translations, and chapter Q&A without leaving the book."
+      },
+      {
+        "title": "Teach in the local language",
+        "description": "Use local-language translations and voice-supported reading checks for multilingual classrooms."
+      }
+    ],
+    "why": {
+      "eyebrow": "Why this workflow works",
+      "title": "Keep every teaching task close to the same chapter source.",
+      "description": "Instead of hopping between unrelated tools, the system keeps the chapter as the center of the product. That means less searching, fewer repeated steps, and better trust in what the generated content is based on.",
+      "cards": {
+        "progress": {
+          "title": "Visible progress",
+          "description": "Teachers can see whether a chapter already has PDF pages, extracted text, summary, worksheet, or other outputs."
+        },
+        "focus": {
+          "title": "Less cognitive load",
+          "description": "One screen answers one question at a time: find a book, prepare a chapter, or generate a teaching tool."
+        }
+      }
+    },
+    "featureCards": [
+      {
+        "title": "Chapter-ready teaching flow",
+        "description": "The product is shaped around your backend flow: textbook upload, TOC extraction, chapter detection, chapter creation, and chapter-level tools.",
+        "points": [
+          "Upload and manage PDFs",
+          "Auto-create chapter records",
+          "Keep chapter status visible"
+        ]
+      },
+      {
+        "title": "Tools for real classroom prep",
+        "description": "Each chapter becomes a working unit for planning, practice, revision, and student support.",
+        "points": [
+          "Summary and key concepts",
+          "Worksheet and quiz generation",
+          "Lesson plan support"
+        ]
+      },
+      {
+        "title": "Local language support",
+        "description": "Teachers can translate prepared material and respond to multilingual classroom needs faster.",
+        "points": [
+          "Summary or chapter translation",
+          "Voice transcription support",
+          "Reading evaluation flow"
+        ]
+      },
+      {
+        "title": "Rural-friendly usage",
+        "description": "The interface is mobile-friendly, low-clutter, and focused on quick decisions rather than dashboard noise.",
+        "points": [
+          "Saved offline copies",
+          "Large touch targets",
+          "Clear progress and status feedback"
+        ]
+      }
+    ],
+    "conditions": {
+      "eyebrow": "Designed for real school conditions",
+      "title": "Friendly on mobile, clear on desktop, and useful even when connectivity is uneven.",
+      "description": "The UI is intentionally large-touch, low-noise, and status-rich so a teacher can work quickly during preparation time, on a school computer, or from a phone before class.",
+      "teacherActionsTitle": "What teachers can do today",
+      "teacherActions": [
+        "Generate chapter summaries for quick revision",
+        "Prepare worksheets and quizzes from the same chapter",
+        "Translate teaching material into local classroom languages",
+        "Create study schedules for chapter coverage",
+        "Use voice transcription and reading evaluation for student support"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Ready for the classroom",
+      "title": "Move from textbook to teaching material without breaking your flow.",
+      "description": "Open the library, upload a PDF, mark the TOC once, and start working chapter by chapter.",
+      "buttons": {
+        "library": "Go to library",
+        "about": "Learn more"
+      }
+    }
+  },
+  "libraryPage": {
+    "loadingStage": "Loading textbooks, saved progress, and chapter readiness",
+    "common": {
+      "unknownAuthor": "Unknown",
+      "unknownAuthorLong": "Unknown author"
+    },
+    "uploadModal": {
+      "eyebrow": "New textbook",
+      "description": "Add the book once, then use TOC selection and chapter tools inside the book detail workspace.",
+      "pdfFile": "PDF file",
+      "titleLabel": "Title",
+      "titlePlaceholder": "Example: Grade 6 Mathematics",
+      "authorLabel": "Author",
+      "authorPlaceholder": "Book author or publisher",
+      "helper": "After upload, open the book detail page to set the table of contents, detect chapters, and generate chapter tools."
+    },
+    "stats": {
+      "textbooks": {
+        "label": "Textbooks",
+        "description": "Uploaded and available in this workspace"
+      },
+      "tocReady": {
+        "label": "TOC ready",
+        "description": "Books ready for automatic chapter work"
+      },
+      "chapters": {
+        "label": "Chapters",
+        "description": "Chapter records already prepared"
+      }
+    },
+    "errors": {
+      "invalidPdf": "Please select a valid PDF file.",
+      "allFields": "Please fill in all fields.",
+      "connectionRequired": "Uploading a textbook requires an internet connection.",
+      "uploadFailed": "Failed to upload textbook.",
+      "title": "Library unavailable right now",
+      "retry": "Try again"
+    },
+    "hero": {
+      "eyebrow": "Teacher library",
+      "title": "Keep every textbook, chapter, and teaching tool in one steady workspace.",
+      "description": "Use this library to upload textbooks, review TOC readiness, and move into chapter preparation without losing track of what is already prepared.",
+      "uploadButton": "Upload textbook"
+    },
+    "filters": {
+      "searchLabel": "Search textbooks",
+      "searchPlaceholder": "Search by title, author, or file name",
+      "authorLabel": "All authors",
+      "allAuthors": "All authors",
+      "tocLabel": "TOC status",
+      "tocAll": "All books",
+      "tocReady": "TOC ready",
+      "tocNeeded": "Needs TOC setup",
+      "showingCount": "Showing {{shown}} of {{total}} textbooks."
+    },
+    "empty": {
+      "title": "No textbooks match this view",
+      "description": "Adjust your search or filters, or upload a new textbook to begin the chapter workflow."
+    },
+    "card": {
+      "bookId": "Book {{id}}",
+      "tocReady": "TOC ready",
+      "tocNeeded": "TOC needed",
+      "pages": "Pages",
+      "chapters": "Chapters",
+      "sourceFile": "Source file",
+      "uploaded": "Uploaded {{date}}",
+      "readyForTools": "Ready for tools",
+      "openWorkspace": "Open textbook workspace"
+    }
+  },
+  "loginPage": {
+    "destinations": {
+      "library": "Textbook library",
+      "book": "textbook workspace",
+      "home": "home page",
+      "workspace": "teacher workspace"
+    },
+    "demoFailed": "Demo login failed. Please try again.",
+    "hero": {
+      "badge": "Teacher access",
+      "afterSignIn": "After sign in: {{destination}}",
+      "title": "Log in once and continue from the exact teaching step you were working on.",
+      "description": "This login flow is kept simple on purpose: clear fields, large buttons, remembered teacher name, and a direct path into the classroom workspace."
+    },
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sign in with teacher access"
+      },
+      {
+        "title": "Step 2",
+        "text": "Go straight to the {{destination}}"
+      },
+      {
+        "title": "Step 3",
+        "text": "Continue textbooks, chapters, and teaching tools"
+      }
+    ],
+    "simpleLogin": {
+      "title": "Why this login is simple",
+      "items": [
+        "The teacher name is remembered on this device for faster repeat access.",
+        "You return to the same protected page you tried to open before logging in."
+      ]
+    },
+    "form": {
+      "eyebrow": "Welcome back",
+      "continueTo": "You will continue to the {{destination}} after sign in.",
+      "lastTeacherHint": "The last teacher name used on this device is filled automatically.",
+      "showPassword": "Show",
+      "hidePassword": "Hide",
+      "signingIn": "Signing in...",
+      "demoAccess": "Use demo access",
+      "fillDemo": "Fill demo username and password"
+    },
+    "notes": {
+      "title": "Teacher-friendly sign-in notes",
+      "items": [
+        "Use the demo access button if you want the fastest route into the workspace.",
+        "You do not need to remember the route manually. The system opens the correct next screen.",
+        "If login fails, the page keeps you here and shows the message clearly."
+      ]
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "About Sahayak",
+      "title": "A rural-teacher-focused platform built to convert textbook content into useful classroom action.",
+      "description": "Sahayak AI supports teachers by making textbook content easier to organize, understand, and convert into classroom-ready material.",
+      "buttons": {
+        "library": "Open textbook library",
+        "login": "Teacher login",
+        "workflow": "See product workflow"
+      }
+    },
+    "quickStats": [
+      {
+        "value": "9",
+        "label": "Teaching languages supported"
+      },
+      {
+        "value": "1",
+        "label": "Textbook-centered workflow"
+      },
+      {
+        "value": "6+",
+        "label": "Chapter teaching tools"
+      },
+      {
+        "value": "Mobile",
+        "label": "Ready for field use"
+      }
+    ],
+    "mission": {
+      "eyebrow": "Mission",
+      "title": "Our mission",
+      "points": [
+        "We want teachers to spend less time repeating setup work and more time teaching clearly, locally, and confidently.",
+        "The interface is deliberately structured around one dominant task at a time so busy educators can move forward without confusion.",
+        "The product is designed around rural teaching realities: shorter prep windows, mixed language classrooms, uneven connectivity, and the need for practical outcomes."
+      ]
+    },
+    "benefits": {
+      "eyebrow": "What teachers receive",
+      "title": "What teachers receive",
+      "items": [
+        "Textbook upload and chapter organization in one place",
+        "Summary, worksheet, quiz, and lesson plan generation from the same chapter",
+        "Local-language translation, chapter chat, and voice support",
+        "Reading evaluation and study schedule planning",
+        "Mobile-friendly navigation with clear status visibility"
+      ],
+      "buttons": {
+        "explore": "Explore workflows",
+        "sample": "Open sample textbook space"
+      }
+    },
+    "workflow": {
+      "eyebrow": "System workflow",
+      "title": "A clear four-step journey from textbook upload to classroom delivery.",
+      "button": "Start from the library",
+      "stepLabel": "Step",
+      "cards": [
+        {
+          "step": "01",
+          "title": "Bring one textbook into the system",
+          "description": "Upload the PDF once and keep it as the single source for every later teaching action."
+        },
+        {
+          "step": "02",
+          "title": "Mark the table of contents",
+          "description": "Teachers select TOC pages and the system turns that structure into usable chapter records."
+        },
+        {
+          "step": "03",
+          "title": "Work chapter by chapter",
+          "description": "Each chapter becomes a clean workspace for summary, worksheet, quiz, translation, chat, and reading tools."
+        },
+        {
+          "step": "04",
+          "title": "Prepare for the classroom faster",
+          "description": "Use schedules, local-language support, and voice tools to get class-ready without juggling multiple apps."
+        }
+      ]
+    },
+    "flipCards": {
+      "eyebrow": "Interactive feature cards",
+      "title": "Tap or click a card to flip it and see what Sahayak does behind the scenes.",
+      "mobileHint": "Mobile friendly: tap to flip",
+      "tapToReturn": "Tap to return",
+      "tapToFlip": "Tap to flip",
+      "detailLabel": "Feature detail",
+      "cards": [
+        {
+          "id": "textbooks",
+          "frontLabel": "Textbook flow",
+          "frontTitle": "Book to chapter workflow",
+          "frontText": "Tap to see how Sahayak turns a textbook into a structured teaching workspace.",
+          "backTitle": "Aligned to the backend textbook flow",
+          "bullets": [
+            "PDF upload and storage",
+            "TOC extraction and saving",
+            "Chapter detection and batch creation",
+            "Book detail workspace for navigation"
+          ]
+        },
+        {
+          "id": "tools",
+          "frontLabel": "Teaching tools",
+          "frontTitle": "Chapter-ready classroom outputs",
+          "frontText": "Tap to see the outputs teachers can generate from each prepared chapter.",
+          "backTitle": "Tools available in the chapter workflow",
+          "bullets": [
+            "Summary and key concepts",
+            "Worksheet and quiz generation",
+            "Lesson plan creation",
+            "Q&A support from chapter context"
+          ]
+        },
+        {
+          "id": "languages",
+          "frontLabel": "Local language support",
+          "frontTitle": "Built for multilingual classrooms",
+          "frontText": "Tap to see how local-language content fits naturally inside the same flow.",
+          "backTitle": "Language-first features",
+          "bullets": [
+            "Translate chapter summary or text",
+            "Generate local-language teaching content",
+            "Voice transcription support",
+            "Lower friction for teachers serving mixed-language students"
+          ]
+        },
+        {
+          "id": "students",
+          "frontLabel": "Student support",
+          "frontTitle": "More than content generation",
+          "frontText": "Tap to see how Sahayak helps with reading practice and study planning too.",
+          "backTitle": "Follow-through for classroom use",
+          "bullets": [
+            "Voice-based reading evaluation",
+            "Study schedule generation",
+            "Visible chapter readiness and progress",
+            "Mobile-friendly access for quick classroom prep"
+          ]
+        }
+      ]
+    },
+    "final": {
+      "eyebrow": "Why this matters",
+      "title": "Sahayak is not presented as a generic AI website. It is a practical teaching system with a specific classroom rhythm.",
+      "description": "The product design now reflects that logic more clearly: one main task at a time, softer glassmorphic surfaces for focus, and stronger calls to action so teachers can move naturally into the real workflow.",
+      "buttons": {
+        "library": "Go to textbook library",
+        "login": "Sign in as teacher",
+        "home": "Return to home"
+      }
+    }
+  },
+  "bookPage": {
+    "loadingStage": "Opening textbook details, TOC status, and chapter workspace",
+    "common": {
+      "ready": "Ready",
+      "pending": "Pending"
+    },
+    "processing": {
+      "extractingToc": "Extracting text from the table of contents",
+      "detectingChapters": "Detecting chapters from the table of contents",
+      "creatingChapters": "Creating chapters and preparing chapter records",
+      "completed": "Chapter setup completed",
+      "details": {
+        "tocExtracted": "TOC text extracted from {{count}} page(s)",
+        "chaptersDetected": "{{count}} chapter(s) detected",
+        "chaptersCreated": "{{count}} chapter(s) created successfully"
+      },
+      "errors": {
+        "extractToc": "Failed to extract table of contents text.",
+        "noTocText": "No TOC text was extracted from the selected pages.",
+        "detectChapters": "Failed to detect chapters from the table of contents.",
+        "noChapters": "No chapters were detected from the TOC.",
+        "createChapters": "Failed to create chapters.",
+        "processChapters": "Failed to process chapters: {{error}}"
+      }
+    },
+    "status": {
+      "pages": {
+        "label": "Pages",
+        "description": "Total pages in this textbook"
+      },
+      "toc": {
+        "label": "TOC",
+        "readyDescription": "Pages {{start}} to {{end}}",
+        "pendingDescription": "Select the TOC pages to continue"
+      },
+      "chapters": {
+        "label": "Chapters",
+        "description": "Chapter records available for teaching tools"
+      }
+    },
+    "hero": {
+      "eyebrow": "Textbook workspace",
+      "byAuthor": "By {{author}}",
+      "unknownAuthor": "Unknown author",
+      "description": "Use this screen to review the textbook, mark the table of contents, create chapters, and open all chapter-level teaching tools from the same source.",
+      "uploaded": "Uploaded {{date}}",
+      "tocCaptured": "TOC captured",
+      "buttons": {
+        "setToc": "Set table of contents",
+        "viewToc": "View TOC pages"
+      }
+    },
+    "notifications": {
+      "processing": {
+        "status": "Processing table of contents",
+        "message": "Preparing chapter records from the selected table of contents"
+      },
+      "success": {
+        "status": "Chapter setup completed",
+        "message": "The table of contents was saved and the chapter workspace has been updated."
+      },
+      "warning": {
+        "status": "TOC saved with follow-up needed",
+        "details": [
+          "The table of contents pages were saved.",
+          "You can retry chapter processing from the chapter section below."
+        ]
+      }
+    },
+    "preview": {
+      "title": "Textbook preview",
+      "description": "Review the PDF and use TOC selection mode when needed.",
+      "tocSelectionActive": "TOC selection active",
+      "loader": "Preparing the PDF viewer"
+    },
+    "workflow": {
+      "eyebrow": "Teacher workflow",
+      "title": "What to do on this screen",
+      "steps": [
+        "1. Confirm the book details and download the source PDF if needed.",
+        "2. Mark the table of contents pages so chapters can be detected correctly.",
+        "3. Open a chapter below to generate summary, worksheet, lesson, quiz, translation, chat, and reading tools."
+      ]
+    },
+    "preparation": {
+      "title": "Preparation status",
+      "textbookUploaded": "Textbook uploaded",
+      "tocSelected": "TOC selected",
+      "chapterWorkspace": "Chapter workspace",
+      "chapterReady": "{{count}} ready"
+    },
+    "chapterSection": {
+      "eyebrow": "Chapter workspace",
+      "title": "Prepare each chapter for teaching",
+      "description": "Expand a chapter to review extracted content and open chapter-level teaching tools aligned with the backend features."
+    }
+  }
+}
