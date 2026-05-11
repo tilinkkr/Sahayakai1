@@ -1,0 +1,142 @@
+.glass-light {
+  background: rgba(255, 253, 248, 0.82);
+  border: 1px solid rgba(217, 227, 214, 0.82);
+  backdrop-filter: blur(14px);
+}
+
+.glass-warm {
+  background: linear-gradient(180deg, rgba(255, 249, 235, 0.92), rgba(246, 250, 247, 0.9));
+  border: 1px solid rgba(217, 227, 214, 0.84);
+  backdrop-filter: blur(12px);
+}
+
+.text-shadow-sm {
+  text-shadow: 0 1px 2px rgba(58, 109, 139, 0.08);
+}
+
+.gradient-warm {
+  background: linear-gradient(135deg, #4d7157 0%, #3a6d8b 52%, #c29638 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-academic {
+  background: linear-gradient(135deg, #a85d3a 0%, #4d7157 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-warm {
+  background: linear-gradient(135deg, #4d7157, #3a6d8b);
+  color: #fffdf7;
+  border: none;
+}
+
+.btn-outline-warm {
+  border: 1px solid rgba(95, 134, 104, 0.3);
+  color: #4d7157;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.card-academic {
+  background: rgba(255, 253, 248, 0.96);
+  border: 1px solid rgba(217, 227, 214, 0.88);
+  border-radius: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.hover-lift {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.input-warm {
+  width: 100%;
+  border: 1px solid rgba(157, 192, 217, 0.35);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-text-strong);
+  padding: 0.9rem 1rem;
+}
+
+.badge-warm {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 999px;
+  border: 1px solid rgba(194, 150, 56, 0.26);
+  background: rgba(255, 249, 235, 0.94);
+  color: #8a6924;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.soft-overlay {
+  background: linear-gradient(180deg, rgba(58, 109, 139, 0.28), rgba(63, 89, 68, 0.42));
+  backdrop-filter: blur(8px);
+}
+
+.surface-grid {
+  background-image:
+    linear-gradient(rgba(157, 192, 217, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(157, 192, 217, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.glass-education-card {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.58), rgba(255, 253, 248, 0.84)),
+    linear-gradient(180deg, rgba(241, 247, 251, 0.2), rgba(255, 249, 235, 0.14));
+  border: 1px solid rgba(217, 227, 214, 0.75);
+  box-shadow: 0 24px 52px -36px rgba(58, 109, 139, 0.34);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.glass-education-soft {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(255, 253, 248, 0.72));
+  border: 1px solid rgba(223, 234, 223, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.flip-card-scene {
+  perspective: 1400px;
+}
+
+.flip-card-shell {
+  position: relative;
+  min-height: 280px;
+  transform-style: preserve-3d;
+  transition: transform 420ms ease;
+}
+
+.flip-card-shell.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  backface-visibility: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+.glass-button {
+  border: 1px solid rgba(217, 227, 214, 0.82);
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}

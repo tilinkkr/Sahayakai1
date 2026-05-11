@@ -1,0 +1,101 @@
+
+> sahayak-ai@0.1.0 start
+> react-scripts start
+
+Starting the development server...
+
+Compiled successfully!
+
+You can now view sahayak-ai in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://192.168.1.6:3000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m
+Compiling...
+Failed to compile.
+
+[eslint] 
+src\components\PdfViewer.js
+Syntax error: Invalid regular expression flag. (358:15) (358:15)
+[1m[31mERROR[39m[22m in [1m./src/components/PdfViewer.js[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\src\components\PdfViewer.js: Invalid regular expression flag. (358:15)
+
+[0m [90m 356 |[39m       setIsSavingToc([36mtrue[39m)[33m;[39m
+ [90m 357 |[39m       [36mconst[39m response [33m=[39m [36mawait[39m apiFetch(
+[31m[1m>[22m[39m[90m 358 |[39m         [33m/[39mapi[33m/[39mv1[33m/[39mextract[35m/textbook/[39m[33m/[39m[36mset[39m[33m-[39mtoc[33m,[39m
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 359 |[39m         {
+ [90m 360 |[39m           method[33m:[39m [32m'POST'[39m[33m,[39m
+ [90m 361 |[39m           headers[33m:[39m {[0m
+    at constructor (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:365:19)
+    at FlowParserMixin.raise (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:6599:19)
+    at FlowParserMixin.readRegexp (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:6364:14)
+    at FlowParserMixin.parseExprAtom (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11313:16)
+    at FlowParserMixin.parseExprAtom (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11081:23)
+    at FlowParserMixin.parseUpdate (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10899:61)
+    at FlowParserMixin.parseExprOps (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:3549:18)
+    at C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10800:39
+    at FlowParserMixin.allowInAnd (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11186:29)
+    at FlowParserMixin.parseSubscript (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11120:19)
+    at FlowParserMixin.parseSubscript (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11085:17)
+    at FlowParserMixin.parseUpdate (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11046:23)
+    at FlowParserMixin.parseAwait (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12278:28)
+    at FlowParserMixin.parseMaybeUnary (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:11015:25)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10899:61)
+    at FlowParserMixin.parseExprOps (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:3549:18)
+    at C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10800:39
+    at FlowParserMixin.allowInAnd (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12421:16)
+    at FlowParserMixin.parseMaybeAssignAllowIn (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:10800:17)
+    at FlowParserMixin.parseVar (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13384:91)
+    at FlowParserMixin.parseVarStatement (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13230:10)
+    at FlowParserMixin.parseStatementContent (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12851:23)
+    at FlowParserMixin.parseStatementLike (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13309:10)
+    at FlowParserMixin.parseBlock (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13297:10)
+    at FlowParserMixin.parseTryStatement (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:13205:23)
+    at FlowParserMixin.parseStatementContent (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12804:21)
+    at FlowParserMixin.parseStatementLike (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (C:\Users\Tilin Bijoy\Desktop\sahayakaiog\frontend\node_modules\@babel\parser\lib\index.js:2918:24)
+
+[1m[31mERROR[39m[22m in [1m[eslint] 
+src\components\PdfViewer.js
+  Line 358:15:  Parsing [1m[31merror[39m[22m[1m: [1m[31mInvalid[39m[22m[1m regular expression flag. (358:15)
+
+[39m[22m
+
+webpack compiled with [1m[31m2 errors[39m[22m
+Compiling...
+Compiled successfully!
+webpack compiled [1m[32msuccessfully[39m[22m

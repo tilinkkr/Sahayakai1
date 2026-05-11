@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start *)",
+      "PowerShell(Start-Process \"http://localhost:3000\")",
+      "PowerShell(Get-Process *)",
+      "Bash(python -c \"from app.api.schedule import router; print\\('schedule.py OK'\\)\")",
+      "Bash(python -c ' *)",
+      "PowerShell(netstat *)",
+      "PowerShell(Stop-Process *)",
+      "Bash(nohup python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload)",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(curl -s http://127.0.0.1:8000/api/v1/schedule/ai-suggest -X POST -H \"Content-Type: application/json\" -d '{\"chapters\":[{\"chapter_name\":\"Test\",\"page_count\":10}],\"teaching_phase\":\"introduction\"}')",
+      "Bash(python *)",
+      "Bash(curl -s http://127.0.0.1:8000/api/v1/schedule/ai-suggest -X POST -H \"Content-Type: application/json\" -d '{\"chapters\":[{\"chapter_name\":\"The Living World\",\"page_count\":18}],\"teaching_phase\":\"introduction\"}')",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(echo \"New backend PID: $!\")",
+      "Bash(curl -s http://127.0.0.1:8000/api/v1/schedule/ai-suggest -X POST -H 'Content-Type: application/json' -d '{\"chapters\":[{\"chapter_name\":\"The Living World\",\"page_count\":18}],\"teaching_phase\":\"introduction\"}')",
+      "PowerShell(taskkill *)"
+    ]
+  }
+}

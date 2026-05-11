@@ -1,0 +1,235 @@
+/* PDF Viewer Styles */
+
+/* React-pdf specific styles */
+.react-pdf__Document {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.react-pdf__Page {
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+  max-width: 100%;
+}
+
+.react-pdf__Page:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15), 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.react-pdf__Page__canvas {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.react-pdf__Page__textContent {
+  border: 1px solid transparent;
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  opacity: 0.2;
+  line-height: 1;
+  user-select: text;
+}
+
+.react-pdf__Page__textContent span {
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+}
+
+.react-pdf__Page__annotations {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.react-pdf__Page__annotations .annotationLayer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+/* Custom scrollbar for PDF viewer */
+.pdf-viewer-container {
+  scroll-behavior: smooth;
+  overflow-y: auto;
+  overflow-x: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-viewer-container::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.pdf-viewer-container::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 6px;
+}
+
+.pdf-viewer-container::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 6px;
+  border: 2px solid #f3f4f6;
+}
+
+.pdf-viewer-container::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Dark mode scrollbar */
+.bg-gray-900.pdf-viewer-container::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+.bg-gray-900.pdf-viewer-container::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-color: #1f2937;
+}
+
+.bg-gray-900.pdf-viewer-container::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Loading animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* Page selection overlay */
+.page-selection-overlay {
+  transition: all 0.3s ease;
+}
+
+.page-selection-overlay:hover {
+  transform: scale(1.02);
+}
+
+/* PDF Page Styles */
+.pdf-page {
+  animation: fadeIn 0.5s ease-in;
+  width: 100% !important;
+}
+
+.pdf-page-container {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+.pdf-document-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth transitions */
+.pdf-viewer-container * {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Page hover effect */
+.pdf-viewer-container .react-pdf__Page:hover {
+  transform: translateY(-2px);
+}
+
+/* Ensure canvas stays within bounds */
+.pdf-viewer-container canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* Ensure canvas stays within bounds */
+.pdf-viewer-container canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .react-pdf__Page {
+    margin: 5px;
+  }
+  
+  .pdf-toolbar {
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+  
+  .pdf-toolbar button {
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  .react-pdf__Page {
+    margin: 0;
+    border-radius: 4px;
+  }
+  
+  .react-pdf__Page__canvas {
+    width: 100% !important;
+  }
+  
+  .pdf-page-container {
+    padding: 0 5px;
+  }
+}
+
+/* Embedded viewer specific styles */
+.embedded .pdf-viewer-container {
+  max-height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Text layer containment */
+.react-pdf__Page__textContent {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Annotation layer containment */
+.react-pdf__Page__annotations {
+  max-width: 100%;
+  overflow: hidden;
+}
